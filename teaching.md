@@ -11,7 +11,7 @@ title: Teaching
   - An Introduction to Statistical Learning with Applications in Python (2023), by James, Witten, Hastie, and Tibshirani (available as free download at the [ISL textbook site](https://www.statlearning.com/))
  <br/>
 
- - **STAT 718: Special Topic - Graphical Models and Network Learning**. Spring 2027
+ - **STAT 718: Topic - Graphical Models and Network Learning**. Spring 2027
 
  <br/>
  
